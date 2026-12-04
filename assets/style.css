@@ -1,0 +1,86 @@
+/* TerraGuard AI - Environmental & Geospatial Dashboard Theme */
+
+.stApp {
+    background-color: #FAF8F5;
+    color: #232B24;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #EEF1EA;
+    border-right: 1px solid #D5DDD0;
+}
+
+.tg-hero {
+    background: linear-gradient(135deg, #21441E 0%, #3A6B35 65%, #6A8D5E 100%);
+    color: #FFFFFF;
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 4px 14px rgba(33, 68, 30, 0.14);
+}
+
+.tg-hero h1 {
+    margin: 0 0 0.35rem 0;
+    font-size: 1.95rem;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.tg-hero p {
+    margin: 0;
+    font-size: 1.0rem;
+    color: #E8F0E6;
+}
+
+.tg-card {
+    background-color: #FFFFFF;
+    border: 1px solid #DDD7CA;
+    border-left: 4px solid #2D5A27;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.9rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.tg-card h4 {
+    margin: 0 0 0.35rem 0;
+    color: #21441E;
+    font-size: 1.02rem;
+}
+
+.tg-card p {
+    margin: 0;
+    color: #465047;
+    font-size: 0.92rem;
+}
+
+.tg-demo-badge {
+    display: inline-block;
+    background-color: #FFF3CD;
+    color: #7A4F01;
+    border: 1px solid #F0C36D;
+    border-radius: 6px;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.tg-disclaimer {
+    background-color: #F4EFE6;
+    border: 1px solid #D8CBB8;
+    border-left: 4px solid #A6633C;
+    border-radius: 8px;
+    padding: 0.85rem 1.1rem;
+    font-size: 0.9rem;
+    color: #3D3329;
+    margin: 0.75rem 0;
+}
+
+div[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #DDD7CA;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+}
